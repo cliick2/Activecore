@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Activecore – Core Strength, Home Workouts, Posture and Active Living Guides</title>
+<meta name="description" content="Activecore is an information site about building a strong core and an active life: beginner home workouts, posture, mobility, daily movement habits and recovery.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.YOURDOMAIN.com/">
+<meta property="og:title" content="Activecore – Core Strength, Home Workouts, Posture and Active Living Guides">
+<meta property="og:description" content="Beginner guides to core strength, home workouts, posture, mobility and recovery.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.YOURDOMAIN.com/">
+
+<!-- ===== GOOGLE ADSENSE CODE: yahan apna AdSense script paste karein ===== -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<!-- ======================================================================= -->
+
+<!-- Google Analytics (optional): yahan GA4 code paste karein -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;900&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Activecore","url":"https://www.YOURDOMAIN.com/","description":"Core strength, home workouts, posture and active living guides."}
+</script>
+
+<style>
+:root{
+  --ink:#1B2A33; --bg:#EEF1F0; --paper:#FFFFFF; --teal:#0E7C86; --orange:#F26A21;
+  --stone:#C9D2D1; --muted:#566872; --line:#D3DBDA;
+  --head:'Archivo','Arial Black',Arial,sans-serif;
+  --body:'Work Sans',Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{--ink:#E8EEF0; --bg:#10191E; --paper:#18262D; --muted:#9FB2BB; --line:#2C414B; --teal:#3FC1CD; --stone:#35505C;}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);font-size:1.08rem;line-height:1.75;color:var(--ink);background:var(--bg)}
+a{color:var(--teal)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* header */
+header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-family:var(--head);font-weight:900;font-size:1.65rem;letter-spacing:-.5px}
+.logo span{color:var(--orange)}
+nav ul{list-style:none;display:flex;gap:22px;flex-wrap:wrap}
+nav a{font-family:var(--head);font-weight:700;font-size:.98rem;text-decoration:none;color:var(--ink)}
+nav a:hover{color:var(--orange)}
+
+/* hero */
+.hero{background:linear-gradient(135deg,#12303A 0%,#0E7C86 100%);color:#fff;padding:90px 0 76px}
+.hero h1{font-family:var(--head);font-weight:900;font-size:clamp(2.3rem,6vw,4.4rem);line-height:1.02;letter-spacing:-1px;max-width:14ch}
+.hero p{max-width:60ch;margin-top:22px;color:#DCEFF1}
+.btn{display:inline-block;margin-top:30px;background:var(--orange);color:#fff;font-family:var(--head);font-weight:700;padding:14px 30px;border-radius:6px;text-decoration:none}
+.btn:hover{background:#D5560F}
+.stats{display:flex;gap:36px;flex-wrap:wrap;margin-top:40px;border-top:1px solid rgba(255,255,255,.3);padding-top:24px}
+.stats div{font-size:.98rem;color:#DCEFF1;max-width:200px}
+.stats strong{display:block;font-family:var(--head);font-size:1.15rem;color:#fff}
+
+/* layout */
+main{padding:56px 0}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px}
+article.section{margin-bottom:56px;scroll-margin-top:90px}
+h2{font-family:var(--head);font-weight:900;font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.15;letter-spacing:-.5px;margin-bottom:16px;padding-bottom:10px;border-bottom:4px solid var(--teal)}
+article.section:nth-of-type(even) h2{border-color:var(--orange)}
+h3{font-family:var(--head);font-size:1.25rem;margin:24px 0 6px}
+p{margin-bottom:16px}
+ul.list,ol.list{margin:0 0 18px 24px}
+ul.list li,ol.list li{margin-bottom:8px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:22px 0}
+.tip{border-left:6px solid var(--orange)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:18px 0}
+.cards .box{margin:0;border-top:5px solid var(--teal)}
+.cards .box:nth-child(even){border-top-color:var(--orange)}
+.cards h3{margin-top:0}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.98rem}
+.scroll{overflow-x:auto}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-family:var(--head);background:var(--paper)}
+
+/* ads: clearly labelled, never disguised as content */
+.ad{margin:36px 0;text-align:center}
+.ad small{display:block;font-family:var(--head);font-size:.78rem;color:var(--muted);margin-bottom:6px}
+.ad .slot{min-height:120px;border:1px dashed var(--stone);display:flex;align-items:center;justify-content:center;color:var(--muted);font-family:var(--head);border-radius:6px}
+
+/* sidebar */
+aside .box h3{margin-top:0}
+aside ul{list-style:none}
+aside li{margin-bottom:10px;font-family:var(--head);font-size:.98rem}
+.sticky{position:sticky;top:96px}
+
+/* faq */
+details{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px 20px;margin-bottom:12px}
+summary{font-family:var(--head);font-weight:700;cursor:pointer}
+details p{margin:12px 0 0}
+
+/* disclaimer */
+.disclaimer{background:var(--paper);border:2px solid var(--orange);border-radius:8px;padding:26px 28px;font-size:1rem}
+.disclaimer h2{border:none;padding:0}
+
+/* footer */
+footer{background:#12202A;color:#BFD0D6;padding:48px 0 28px;font-size:1rem}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
+footer h4{font-family:var(--head);color:#fff;margin-bottom:12px}
+footer a{color:#BFD0D6;text-decoration:none}
+footer a:hover{color:var(--orange)}
+footer ul{list-style:none}
+footer li{margin-bottom:8px}
+.copy{border-top:1px solid #2C414B;margin-top:32px;padding-top:20px;text-align:center;font-size:.9rem}
+
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr}
+  .sticky{position:static}
+  .fgrid{grid-template-columns:1fr}
+  header{position:static}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="/" aria-label="Activecore home">
+      <svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" fill="none" stroke="#0E7C86" stroke-width="5"/>
+        <circle cx="32" cy="32" r="19" fill="none" stroke="#0E7C86" stroke-width="5" opacity=".55"/>
+        <circle cx="32" cy="32" r="9" fill="#F26A21"/>
+        <path d="M32 3v10M32 51v10M3 32h10M51 32h10" stroke="#F26A21" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      Active<span>core</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#core">Core Strength</a></li>
+        <li><a href="#home">Home Workouts</a></li>
+        <li><a href="#posture">Posture</a></li>
+        <li><a href="#daily">Daily Movement</a></li>
+        <li><a href="#recovery">Recovery</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Strong core. Active life.</h1>
+    <p>Activecore is an independent information site about building a stronger core and moving more in everyday life. We explain the basics of core training, simple home workouts, good posture, mobility and recovery in clear language, without extreme promises.</p>
+    <a class="btn" href="#core">Understand your core</a>
+    <div class="stats">
+      <div><strong>Core first</strong>Why the trunk muscles support almost every movement</div>
+      <div><strong>No gym needed</strong>Bodyweight routines for small spaces</div>
+      <div><strong>Small steps</strong>Habits you can keep for months</div>
+    </div>
+  </div>
+</section>
+
+<main>
+<div class="wrap layout">
+
+<div class="content">
+
+  <article class="section" id="core">
+    <h2>What is your core and why does it matter?</h2>
+    <p>The core is not only the abs. It is a group of muscles around the trunk, including the deep abdominal muscles, the obliques, the muscles along the spine, the hips and the pelvic floor. Together they stabilise your body when you walk, lift, carry, sit and play sport.</p>
+    <p>A well-trained core does not guarantee a flat stomach or protect you from every ache, but it helps you control movement, hold good posture and transfer force between your upper and lower body.</p>
+    <div class="cards">
+      <div class="box"><h3>Stability</h3><p>Resisting unwanted movement, like keeping your body straight in a plank.</p></div>
+      <div class="box"><h3>Strength</h3><p>Producing force, like lifting a bag or standing up from a low seat.</p></div>
+      <div class="box"><h3>Control</h3><p>Moving smoothly, like rotating to look behind you without losing balance.</p></div>
+    </div>
+    <div class="box tip"><strong>Myth check:</strong> endless crunches do not burn fat from your belly. Body fat reduces across the whole body through overall activity, food habits and sleep.</div>
+  </article>
+
+  <article class="section" id="home">
+    <h2>Beginner home workout: no equipment</h2>
+    <p>Do this routine two or three times a week on non-consecutive days. Move slowly, breathe normally and stop any exercise that causes sharp pain.</p>
+    <div class="scroll">
+    <table>
+      <thead><tr><th>Exercise</th><th>What it trains</th><th>Beginner dose</th></tr></thead>
+      <tbody>
+        <tr><td>Dead bug</td><td>Deep abdominals, control</td><td>2 sets of 6 per side</td></tr>
+        <tr><td>Forearm plank (knees allowed)</td><td>Trunk stability</td><td>2 holds of 15–20 seconds</td></tr>
+        <tr><td>Bird dog</td><td>Spine and hip stability</td><td>2 sets of 6 per side</td></tr>
+        <tr><td>Glute bridge</td><td>Hips and lower back support</td><td>2 sets of 10</td></tr>
+        <tr><td>Side plank (knees allowed)</td><td>Obliques</td><td>2 holds of 10–15 seconds per side</td></tr>
+        <tr><td>Bodyweight squat</td><td>Legs and trunk together</td><td>2 sets of 8–10</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <h3>How to progress</h3>
+    <ol class="list">
+      <li>Stay at the same level for two weeks until it feels comfortable.</li>
+      <li>Add a few seconds to holds or a couple of repetitions to sets.</li>
+      <li>Then move to harder versions, such as full plank instead of knees-down.</li>
+    </ol>
+    <p>Warm up for five minutes first with marching on the spot, arm circles and gentle hip circles. Finish with easy stretching.</p>
+  </article>
+
+  <div class="ad" aria-label="Advertisement">
+    <small>Advertisement</small>
+    <!-- ===== ADSENSE AD UNIT 1: yahan apna ad code paste karein ===== -->
+    <!--
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+    <div class="slot">Ad space</div>
+  </div>
+
+  <article class="section" id="posture">
+    <h2>Posture and mobility for desk workers</h2>
+    <p>Long hours of sitting are common, and they can leave you feeling stiff in the neck, shoulders and hips. Changing position often is more useful than searching for one perfect posture.</p>
+    <h3>A simple desk set-up</h3>
+    <ul class="list">
+      <li>Feet flat on the floor, knees roughly at hip height.</li>
+      <li>Screen top at or slightly below eye level, about an arm's length away.</li>
+      <li>Elbows close to the body and forearms supported, wrists straight.</li>
+      <li>Lower back supported by the chair or a small cushion.</li>
+    </ul>
+    <h3>Two-minute movement breaks</h3>
+    <p>Every 30 to 45 minutes, stand up and try shoulder rolls, a gentle neck tilt to each side, a standing hip stretch and a short walk to refill your water. These micro-breaks cost little time and help you feel fresher.</p>
+  </article>
+
+  <article class="section" id="daily">
+    <h2>Building an active day</h2>
+    <p>Structured workouts are valuable, yet the movement you do the rest of the day adds up too. Many adults benefit from regular moderate activity across the week, and general health guidance often suggests aiming for around 150 minutes of moderate activity weekly if you are able. Check what is right for you with a health professional.</p>
+    <h3>Easy ways to move more</h3>
+    <ul class="list">
+      <li>Take stairs when it is safe and practical.</li>
+      <li>Walk or cycle short trips instead of driving.</li>
+      <li>Walk while taking phone calls.</li>
+      <li>Stretch while watching television.</li>
+      <li>Schedule workouts like appointments, and keep them short on busy days.</li>
+    </ul>
+    <h3>Keep going</h3>
+    <p>Motivation fades for everyone. Pick activities you enjoy, track completed sessions on a simple calendar, and invite a friend or family member to join. A short ten-minute session still counts.</p>
+  </article>
+
+  <div class="ad" aria-label="Advertisement">
+    <small>Advertisement</small>
+    <!-- ===== ADSENSE AD UNIT 2: yahan apna ad code paste karein ===== -->
+    <!--
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+    <div class="slot">Ad space</div>
+  </div>
+
+  <article class="section" id="recovery">
+    <h2>Recovery: sleep, food and rest days</h2>
+    <p>You get stronger during recovery, not only during the workout itself. Plan it as carefully as training.</p>
+    <ul class="list">
+      <li><strong>Sleep:</strong> most adults feel better with seven to nine hours. Keep a regular bedtime where possible.</li>
+      <li><strong>Food:</strong> regular meals with vegetables, fruit, whole grains and a source of protein support an active lifestyle.</li>
+      <li><strong>Water:</strong> drink regularly through the day, more in hot weather or long sessions.</li>
+      <li><strong>Rest days:</strong> take at least one or two a week, with light walking if you like.</li>
+      <li><strong>Soreness:</strong> mild muscle soreness after new exercise is normal. Sharp, sudden or lasting pain is not, so stop and seek advice.</li>
+    </ul>
+    <div class="box tip"><strong>Important:</strong> Activecore offers general education and is not a substitute for personal medical, physiotherapy or nutrition advice.</div>
+  </article>
+
+  <article class="section" id="faq">
+    <h2>Frequently asked questions</h2>
+    <details>
+      <summary>How often should I train my core?</summary>
+      <p>Two to three short sessions a week are enough for most beginners, with rest days between them.</p>
+    </details>
+    <details>
+      <summary>Can core exercises cure back pain?</summary>
+      <p>Not necessarily. Stronger trunk muscles may help some people, but back pain has many causes. If you have ongoing or severe pain, see a doctor or physiotherapist before exercising.</p>
+    </details>
+    <details>
+      <summary>Do I need equipment?</summary>
+      <p>No. Bodyweight exercises on a mat or a carpet are a good place to start. A mat adds comfort but is optional.</p>
+    </details>
+    <details>
+      <summary>Does Activecore sell supplements or programmes?</summary>
+      <p>No. Activecore is an informational website only and does not sell products, supplements or personal coaching.</p>
+    </details>
+  </article>
+
+  <article class="section" id="about">
+    <h2>About Activecore</h2>
+    <p>Activecore was started to give everyday people a clear and honest introduction to core strength and active living. We write original articles, avoid miracle claims, and update pages when we find mistakes or when better guidance appears.</p>
+    <p>Questions, corrections or ideas are welcome. Email us at <a href="mailto:contact@YOURDOMAIN.com">contact@YOURDOMAIN.com</a>.</p>
+  </article>
+
+  <section class="disclaimer" id="disclaimer" aria-labelledby="disc-title">
+    <h2 id="disc-title">Medical and general disclaimer</h2>
+    <p>The content on Activecore is provided for general information and educational purposes only. It is not medical advice, diagnosis or treatment, and it does not create a doctor-patient or trainer-client relationship.</p>
+    <p>Consult a qualified doctor or physiotherapist before beginning any exercise programme, particularly if you have an injury, chronic condition, back or joint problems, are pregnant or postnatal, or have been inactive for a long time. Stop exercising and seek medical help if you feel pain, dizziness, chest discomfort or unusual breathlessness.</p>
+    <p>We aim to keep information accurate and up to date but give no guarantee of completeness or results, which vary between individuals. You use this information at your own risk, and Activecore is not liable for any injury, loss or damage that results. External links and advertisements, including those served by third-party networks such as Google AdSense, are shown for convenience and are clearly labelled. We do not control their content.</p>
+  </section>
+
+</div>
+
+<aside>
+  <div class="sticky">
+    <div class="box">
+      <h3>On this page</h3>
+      <ul>
+        <li><a href="#core">Core strength</a></li>
+        <li><a href="#home">Home workout</a></li>
+        <li><a href="#posture">Posture and mobility</a></li>
+        <li><a href="#daily">Active day</a></li>
+        <li><a href="#recovery">Recovery</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#disclaimer">Disclaimer</a></li>
+      </ul>
+    </div>
+    <div class="ad">
+      <small>Advertisement</small>
+      <!-- ===== ADSENSE AD UNIT 3 (sidebar): yahan apna ad code paste karein ===== -->
+      <div class="slot" style="min-height:250px">Ad space</div>
+    </div>
+  </div>
+</aside>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>Activecore</h4>
+        <p>Independent information on core strength, home workouts, posture and active living. Educational content only.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#core">Core strength</a></li>
+          <li><a href="#home">Home workouts</a></li>
+          <li><a href="#posture">Posture</a></li>
+          <li><a href="#recovery">Recovery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <!-- Apne pages ke sahi link yahan lagayein -->
+          <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="/terms.html">Terms and Conditions</a></li>
+          <li><a href="#disclaimer">Disclaimer</a></li>
+          <li><a href="#about">About / Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">&copy; <span id="yr">2026</span> Activecore. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
